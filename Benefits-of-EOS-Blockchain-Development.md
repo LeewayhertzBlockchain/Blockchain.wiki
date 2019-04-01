@@ -1,6 +1,6 @@
 # Benefits of EOS Blockchain Development
 
-EOS is a blockchain platform that offers the ability to build scalable and secure dApps. The native cryptocurrency of , EOS works similar to that of Ethereum. 
+EOS is a blockchain platform that offers the ability to build scalable and secure dApps. The native cryptocurrency of [EOS Blockchain](https://www.leewayhertz.com/eos-blockchain-development/?utm_source=github), EOS works similar to that of Ethereum. 
 
 Since EOS functions like Ethereum, developers can code smart contracts on it. But EOS seems to beat Ethereum in terms of speed, scalability and efficiency. 
 
